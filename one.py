@@ -5,7 +5,7 @@ import time
 pyautogui.PAUSE = 0.05
 pyautogui.FAILSAFE = False
 ####################
-def vetra():
+def tornado():
     pyautogui.press('w')
     pyautogui.press('w')
     pyautogui.press('q')
@@ -29,7 +29,7 @@ def blast():
     pyautogui.press('e')
     pyautogui.press("r")
     pyautogui.press('d')  
-def inviz():
+def ghostwalk():
     pyautogui.press('q')
     pyautogui.press('q')
     pyautogui.press('w')
@@ -74,7 +74,7 @@ def main():
 
         #example
         if keyboard.is_pressed('1'):
-            vetra() 
+            tornado() 
             time.sleep(2)
             sunstrike()
             emp()
@@ -87,7 +87,7 @@ def main():
         if keyboard.is_pressed('2'):
             coldsnap()
             forge()
-            vetra() 
+            tornado() 
             sunstrike()
             emp()
             icewall()
@@ -95,14 +95,13 @@ def main():
             meteor()
             alacrity()
             blast()
-            inviz()
+            ghostwalk()
 
             #placeholders
         if keyboard.is_pressed('3'):
             pass
         if keyboard.is_pressed('4'):
             pass
-  
         if keyboard.is_pressed('5'):
             pass
 
